@@ -1,25 +1,26 @@
-import useAppReducer from "../customHooks/useAppReducer";
+import { useContext } from "react";
+// import useAppReducer from "../customHooks/useAppReducer";
+import { ThemeContext } from "../store/context";
 
 const ListComponent = () => {
-    const [state] = useAppReducer();
-    
-    return  <div className="list">
+  const phoneNumbers = useContext(ThemeContext);
+  console.log(phoneNumbers.state);
+  return (
+    <div className="list">
       <ul>
-        <li>
-          <a href="#" className="">
-            <span>Greg</span>
-            <i className="fa fa-arrow-right"></i>
+        {phoneNumbers.state.list.map((item)=> {
+          return (
+            <li key={item.id}>
+          <a href={`tel:${item.phone}`} className="">
+            <span>{item.name.toUpperCase()}</span>
+            {/* <i className="fa fa-arrow-right"></i> */}
           </a>
         </li>
-        <li>
-          <a href="#" className="">
-            <span>Jane</span>
-            <i className="fa fa-arrow-right"></i>
-          </a>
-        </li>
+          )
+        })}
       </ul>
     </div>
-}
-
+  );
+};
 
 export default ListComponent;

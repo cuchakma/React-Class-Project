@@ -3,20 +3,25 @@ body {
   font: 16px/1.4 Roboto, sans-serif;
   color: #333;
 }
+
 .container {
-  min-width: 768px;
+  max-width: 1200px;
+  margin: 0 AUTO;
 }
-header, 
+
+header,
 .header {
   display: flex;
   background: #3F51B5;
   color: #FFF;
   padding: 10px 30px;
-  alignItems: center;
+  align-items: center;
 }
+
 .header {
   padding: 10px 15px;
 }
+
 header a.btn,
 .header a.btn {
   display: inline-block;
@@ -26,35 +31,49 @@ header a.btn,
   margin-left: 20px;
   font-size: 14px;
 }
+
 header .body,
 .header .body {
   flex: 1;
 }
+
 main {
   display: flex;
   padding: 30px;
 }
+
 .list {
   flex: 2;
 }
+
 .list ul {
   padding-left: 0;
   list-style: none;
 }
+
 .list a {
   display: flex;
-  alignItems: center;
+  align-items: center;
   padding: 10px 15px;
   color: #333;
   text-decoration: none;
   border-bottom: 1px solid #EEE;
 }
+
+.list a:hover {
+
+  color: #EEE;
+  background: #3F51B5;
+}
+
 .list a.selected {
   background: #EEE;
 }
+
 .list a span {
   flex: 1;
 }
+
 .list a i {
   color: #999;
 }
@@ -64,26 +83,34 @@ main {
   margin-left: 30px;
   border: 1px solid #EEE;
 }
-form .form-group {
-  display: flex;
-  border-bottom: 1px solid #EEE;
+.form-container{
+  padding: 20px;
+}
+.form-group {
+  text-align: center;
   padding: 10px 15px;
 }
-form .form-group label {
+
+label {
   display: inline-block;
-  width: 100px;
+  width: 50px;
 }
-form .form-group input {
-  flex: 1;
+
+input {
   font-size: 16px;
-  border: none;
+  border: 1px solid #dfdfdf;
   outline: none;
-  padding: 0;
+  padding: 5px;
+  background: #fff;
 }
-form .action {
-  padding: 15px;
+
+table {
+  padding: 20px;
 }
-form .btn  {
+
+
+.btn {
+  margin-top: 20px;
   display: block;
   box-sizing: border-box;
   font-size: 14px;
@@ -93,6 +120,10 @@ form .btn  {
   border-radius: 2px;
   padding: 10px;
   width: 100%;
-  box-shadow: 0 3px 3px rgba(0,0,0,0.2);
+  cursor: pointer;
+  box-shadow: 0 3px 3px rgba(0, 0, 0, 0.2);
 }
 
+.contacts-header .right a {
+  color: #fff;
+}

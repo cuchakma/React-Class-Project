@@ -6,9 +6,12 @@ const Header = () => {
           Contacts
         </div>
         <div className="right">
-          <a 
-            href="#" 
-            className="btn" 
+          <a
+            href="#"
+            className=""
+            onClick={() => {
+              window.location.reload();
+            }}
           >
             Reload
           </a>
